@@ -1,6 +1,6 @@
 {
  "asof": "20261130",
- "generated_at": "2026-12-01 07:00 KST",
+ "generated_at": "2026-12-01 07:43 KST",
  "composite": {
   "score": 36.2,
   "label": "공포",
@@ -177,24 +177,24 @@
   "foreign": "trend endpoint: snapshot only (1 day per run), 1775 days total",
   "investor_probe": "legacy html: er {'bizdate': '20261201', 'sosok': '', 'page': 1}: HTTP 410 | index/KOSPI/investor: HTTP 404 | index/KOSPI/investorTrend: HTTP 404 | index/KOSPI/trend/daily: HTTP 404",
   "turnover": "유니버스 350종목 거래대금 합계 (계산값) (1729 days)",
-  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f76d7f50590>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
-  "us_feargreed": "ok (1575 days; base +1)",
+  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x72d7a71f4c50>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
+  "us_feargreed": "ok (1575 days; base +0)",
   "vkospi": "unavailable (0 fetched, 0 total incl. stored)",
   "volatility_mode": "realized (vkospi days aligned: 0)"
  },
  "log": [
-  "[07:00:53] index rows: KOSPI 1729  KOSDAQ 1729  asof 20261130",
-  "[07:00:56] market_sum sosok=0: no stock table (tables=0, html=99230b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:00:56] market_sum sosok=1: no stock table (tables=0, html=99230b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:00:56] market list from HTML too short, trying Naver mobile API",
-  "[07:01:15] listed rows: 3889",
-  "[07:01:22] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
-  "[07:01:22] universe: 350  (top mktcap proxy)",
-  "[07:03:34] universe history: naver: 350 ok / 0 failed",
-  "[07:03:46] turnover api failed (rows=0); using universe trading value",
-  "[07:04:07] vkospi siseJson rows: 0",
-  "[07:04:07] vkospi mobile api rows: 0",
-  "[07:04:14] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
-  "[07:04:15] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1775 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f76d7f50590>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
+  "[07:43:27] index rows: KOSPI 1729  KOSDAQ 1729  asof 20261130",
+  "[07:43:28] market_sum sosok=0: no stock table (tables=0, html=99230b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[07:43:29] market_sum sosok=1: no stock table (tables=0, html=99230b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[07:43:29] market list from HTML too short, trying Naver mobile API",
+  "[07:43:45] listed rows: 3889",
+  "[07:43:51] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
+  "[07:43:51] universe: 350  (top mktcap proxy)",
+  "[07:45:44] universe history: naver: 350 ok / 0 failed",
+  "[07:45:56] turnover api failed (rows=0); using universe trading value",
+  "[07:46:16] vkospi siseJson rows: 0",
+  "[07:46:17] vkospi mobile api rows: 0",
+  "[07:46:23] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
+  "[07:46:24] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1775 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x72d7a71f4c50>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
  ]
 }
