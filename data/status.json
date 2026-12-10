@@ -1,55 +1,55 @@
 {
  "asof": "20261210",
- "generated_at": "2026-12-10 09:13 KST",
+ "generated_at": "2026-12-10 19:29 KST",
  "composite": {
-  "score": 47.3,
+  "score": 47.5,
   "label": "중립",
-  "prev": 46.2,
+  "prev": 46.26,
   "week": 48.31,
-  "month": 19.97,
-  "year": 48.94,
-  "year3": 48.71,
+  "month": 19.91,
+  "year": 48.89,
+  "year3": 48.49,
   "n_components": 7
  },
  "overheat": {
-  "score": 16.1,
+  "score": 17.7,
   "label": "냉각",
   "prev": 16.1,
-  "week": 17.81,
-  "month": 19.43,
-  "year": 81.72,
-  "year3": 36.63,
+  "week": 17.77,
+  "month": 19.16,
+  "year": 81.65,
+  "year3": 36.78,
   "n_components": 7
  },
  "us": {
   "score": 28.8,
   "label": "공포",
   "rating": "fear",
-  "prev": 30.7,
-  "week": 43.2,
-  "month": 31.5,
-  "year": 40.9,
+  "prev": 28.8,
+  "week": 41.9,
+  "month": 37.4,
+  "year": 36.4,
   "year3": 41.46,
-  "asof": "20261209",
-  "days": 1582
+  "asof": "20261210",
+  "days": 1583
  },
  "components": {
-  "momentum": 15.4,
-  "strength": 41.4,
-  "breadth": 95.0,
-  "volatility": 40.2,
-  "safehaven": 41.4,
-  "foreign": 78.2,
-  "leverage": 19.4
+  "momentum": 14.6,
+  "strength": 43.0,
+  "breadth": 90.2,
+  "volatility": 41.4,
+  "safehaven": 37.4,
+  "foreign": 75.0,
+  "leverage": 31.0
  },
  "heat_components": {
-  "h_trend": 3.3,
-  "h_speed": 3.4,
+  "h_trend": 3.0,
+  "h_speed": 2.9,
   "h_upvol": 0.0,
-  "h_retail": 15.0,
-  "h_leverage": 19.4,
-  "h_gap": 5.5,
-  "h_turnover": 66.1
+  "h_retail": 14.6,
+  "h_leverage": 31.0,
+  "h_gap": 5.4,
+  "h_turnover": 67.0
  },
  "backtest": [
   {
@@ -57,8 +57,8 @@
    "name": "2021.1 동학개미 정점",
    "date": "20210125",
    "kospi": 3208.99,
-   "feargreed": 75.7,
-   "overheat": 88.9,
+   "feargreed": 75.6,
+   "overheat": 89.2,
    "verdict": "포착"
   },
   {
@@ -66,8 +66,8 @@
    "name": "2024.7 밸류업 랠리 고점",
    "date": "20240711",
    "kospi": 2891.35,
-   "feargreed": 83.6,
-   "overheat": 66.1,
+   "feargreed": 83.7,
+   "overheat": 66.0,
    "verdict": "부분"
   },
   {
@@ -103,7 +103,7 @@
    "date": "20240805",
    "kospi": 2441.55,
    "feargreed": 14.8,
-   "overheat": 48.0,
+   "overheat": 47.6,
    "verdict": "포착"
   },
   {
@@ -112,7 +112,7 @@
    "date": "20250409",
    "kospi": 2293.7,
    "feargreed": 12.5,
-   "overheat": 37.3,
+   "overheat": 37.4,
    "verdict": "포착"
   },
   {
@@ -120,7 +120,7 @@
    "name": "2026.3 이란 전쟁",
    "date": "20260331",
    "kospi": 5052.46,
-   "feargreed": 18.1,
+   "feargreed": 17.9,
    "overheat": 74.9,
    "verdict": "포착"
   },
@@ -136,16 +136,16 @@
  ],
  "breadth_all": {
   "KOSPI": {
-   "adv": 1226,
-   "dec": 502,
-   "unch": 387,
-   "total": 2115
+   "adv": 1297,
+   "dec": 703,
+   "unch": 120,
+   "total": 2120
   },
   "KOSDAQ": {
-   "adv": 1219,
-   "dec": 339,
-   "unch": 205,
-   "total": 1763
+   "adv": 955,
+   "dec": 622,
+   "unch": 187,
+   "total": 1764
   }
  },
  "universe": {
@@ -155,20 +155,20 @@
  },
  "universe_all": {
   "n": 350,
-  "adv": 274,
-  "dec": 73,
-  "unch": 3,
-  "p20": 88.0,
-  "p50": 58.3,
-  "p200": 27.9,
-  "nh": 2,
-  "nl": 0,
-  "adr10": 20.11
+  "adv": 217,
+  "dec": 126,
+  "unch": 7,
+  "p20": 82.3,
+  "p50": 55.7,
+  "p200": 26.4,
+  "nh": 4,
+  "nl": 1,
+  "adr10": 17.0
  },
  "status": {
   "index": "ok",
-  "market_sum": "html 0 / mobile api 3878",
-  "listed": "3878 rows, 2561 common stocks, mktcap parsed 2561",
+  "market_sum": "html 0 / mobile api 3884",
+  "listed": "3884 rows, 2565 common stocks, mktcap parsed 2565",
   "universe_kospi": "top mktcap proxy",
   "universe_kosdaq": "top mktcap proxy",
   "universe_history": "naver: 350 ok / 0 failed",
@@ -177,24 +177,24 @@
   "foreign": "trend endpoint: snapshot only (1 day per run), 1783 days total",
   "investor_probe": "legacy html: er {'bizdate': '20261210', 'sosok': '', 'page': 1}: HTTP 410 | index/KOSPI/investor: HTTP 404 | index/KOSPI/investorTrend: HTTP 404 | index/KOSPI/trend/daily: HTTP 404",
   "turnover": "유니버스 350종목 거래대금 합계 (계산값) (1730 days)",
-  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7cfddb815e50>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
-  "us_feargreed": "ok (1582 days; base +0)",
+  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7436e3702ad0>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
+  "us_feargreed": "ok (1583 days; base +1)",
   "vkospi": "unavailable (0 fetched, 0 total incl. stored)",
   "volatility_mode": "realized (vkospi days aligned: 0)"
  },
  "log": [
-  "[09:13:04] index rows: KOSPI 1730  KOSDAQ 1730  asof 20261210",
-  "[09:13:07] market_sum sosok=0: no stock table (tables=0, html=99499b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[09:13:07] market_sum sosok=1: no stock table (tables=0, html=99499b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[09:13:07] market list from HTML too short, trying Naver mobile API",
-  "[09:13:28] listed rows: 3878",
-  "[09:13:34] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
-  "[09:13:34] universe: 350  (top mktcap proxy)",
-  "[09:16:13] universe history: naver: 350 ok / 0 failed",
-  "[09:16:25] turnover api failed (rows=0); using universe trading value",
-  "[09:16:46] vkospi siseJson rows: 0",
-  "[09:16:47] vkospi mobile api rows: 0",
-  "[09:16:53] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
-  "[09:16:54] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1783 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7cfddb815e50>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
+  "[19:29:04] index rows: KOSPI 1730  KOSDAQ 1730  asof 20261210",
+  "[19:29:06] market_sum sosok=0: no stock table (tables=0, html=99156b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[19:29:06] market_sum sosok=1: no stock table (tables=0, html=99156b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[19:29:06] market list from HTML too short, trying Naver mobile API",
+  "[19:29:22] listed rows: 3884",
+  "[19:29:29] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
+  "[19:29:29] universe: 350  (top mktcap proxy)",
+  "[19:31:25] universe history: naver: 350 ok / 0 failed",
+  "[19:31:36] turnover api failed (rows=0); using universe trading value",
+  "[19:31:57] vkospi siseJson rows: 0",
+  "[19:31:57] vkospi mobile api rows: 0",
+  "[19:32:04] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
+  "[19:32:05] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1783 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7436e3702ad0>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
  ]
 }
