@@ -1,6 +1,6 @@
 {
  "asof": "20261224",
- "generated_at": "2026-12-25 07:01 KST",
+ "generated_at": "2026-12-25 11:38 KST",
  "composite": {
   "score": 53.1,
   "label": "중립",
@@ -177,24 +177,24 @@
   "foreign": "trend endpoint: snapshot only (1 day per run), 1793 days total",
   "investor_probe": "legacy html: er {'bizdate': '20261225', 'sosok': '', 'page': 1}: HTTP 410 | index/KOSPI/investor: HTTP 404 | index/KOSPI/investorTrend: HTTP 404 | index/KOSPI/trend/daily: HTTP 404",
   "turnover": "유니버스 350종목 거래대금 합계 (계산값) (1729 days)",
-  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f06d7665650>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
+  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f8fa15627d0>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
   "us_feargreed": "ok (1593 days; base +0)",
   "vkospi": "unavailable (0 fetched, 0 total incl. stored)",
   "volatility_mode": "realized (vkospi days aligned: 0)"
  },
  "log": [
-  "[07:01:03] index rows: KOSPI 1729  KOSDAQ 1729  asof 20261224",
-  "[07:01:05] market_sum sosok=0: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:01:06] market_sum sosok=1: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:01:06] market list from HTML too short, trying Naver mobile API",
-  "[07:01:24] listed rows: 3886",
-  "[07:01:30] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
-  "[07:01:30] universe: 350  (top mktcap proxy)",
-  "[07:03:35] universe history: naver: 350 ok / 0 failed",
-  "[07:03:47] turnover api failed (rows=0); using universe trading value",
-  "[07:04:08] vkospi siseJson rows: 0",
-  "[07:04:08] vkospi mobile api rows: 0",
-  "[07:04:15] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
-  "[07:04:16] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1793 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f06d7665650>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
+  "[11:38:21] index rows: KOSPI 1729  KOSDAQ 1729  asof 20261224",
+  "[11:38:24] market_sum sosok=0: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[11:38:25] market_sum sosok=1: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[11:38:25] market list from HTML too short, trying Naver mobile API",
+  "[11:38:45] listed rows: 3886",
+  "[11:38:51] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
+  "[11:38:51] universe: 350  (top mktcap proxy)",
+  "[11:41:11] universe history: naver: 350 ok / 0 failed",
+  "[11:41:24] turnover api failed (rows=0); using universe trading value",
+  "[11:41:45] vkospi siseJson rows: 0",
+  "[11:41:45] vkospi mobile api rows: 0",
+  "[11:41:52] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
+  "[11:41:53] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1793 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f8fa15627d0>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
  ]
 }
