@@ -1,6 +1,6 @@
 {
  "asof": "20261230",
- "generated_at": "2026-12-31 07:01 KST",
+ "generated_at": "2026-12-31 11:49 KST",
  "composite": {
   "score": 53.6,
   "label": "중립",
@@ -177,24 +177,24 @@
   "foreign": "trend endpoint: snapshot only (1 day per run), 1796 days total",
   "investor_probe": "legacy html: er {'bizdate': '20261231', 'sosok': '', 'page': 1}: HTTP 410 | index/KOSPI/investor: HTTP 404 | index/KOSPI/investorTrend: HTTP 404 | index/KOSPI/trend/daily: HTTP 404",
   "turnover": "유니버스 350종목 거래대금 합계 (계산값) (1728 days)",
-  "margin": "skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7fbb3922b810>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))",
+  "margin": "skip: Expecting value: line 1 column 1 (char 0)",
   "us_feargreed": "ok (1596 days; base +0)",
   "vkospi": "unavailable (0 fetched, 0 total incl. stored)",
   "volatility_mode": "realized (vkospi days aligned: 0)"
  },
  "log": [
-  "[07:01:13] index rows: KOSPI 1728  KOSDAQ 1728  asof 20261230",
-  "[07:01:15] market_sum sosok=0: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:01:15] market_sum sosok=1: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:01:15] market list from HTML too short, trying Naver mobile API",
-  "[07:01:33] listed rows: 3886",
-  "[07:01:39] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
-  "[07:01:39] universe: 350  (top mktcap proxy)",
-  "[07:03:49] universe history: naver: 350 ok / 0 failed",
-  "[07:04:00] turnover api failed (rows=0); using universe trading value",
-  "[07:04:21] vkospi siseJson rows: 0",
-  "[07:04:21] vkospi mobile api rows: 0",
-  "[07:04:28] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
-  "[07:04:28] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1796 days total margin=skip: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7fbb3922b810>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)')) vkospi=unavailable (0 fetched, 0 total incl. stored)"
+  "[11:49:44] index rows: KOSPI 1728  KOSDAQ 1728  asof 20261230",
+  "[11:49:46] market_sum sosok=0: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[11:49:47] market_sum sosok=1: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[11:49:47] market list from HTML too short, trying Naver mobile API",
+  "[11:50:04] listed rows: 3886",
+  "[11:50:11] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
+  "[11:50:11] universe: 350  (top mktcap proxy)",
+  "[11:52:11] universe history: naver: 350 ok / 0 failed",
+  "[11:52:21] turnover api failed (rows=0); using universe trading value",
+  "[11:52:23] vkospi siseJson rows: 0",
+  "[11:52:23] vkospi mobile api rows: 0",
+  "[11:52:30] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
+  "[11:52:30] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1796 days total margin=skip: Expecting value: line 1 column 1 (char 0) vkospi=unavailable (0 fetched, 0 total incl. stored)"
  ]
 }
