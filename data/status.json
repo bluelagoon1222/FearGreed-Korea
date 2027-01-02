@@ -1,6 +1,6 @@
 {
  "asof": "20261230",
- "generated_at": "2027-01-02 07:01 KST",
+ "generated_at": "2027-01-02 11:43 KST",
  "composite": {
   "score": 53.6,
   "label": "중립",
@@ -183,18 +183,18 @@
   "volatility_mode": "realized (vkospi days aligned: 0)"
  },
  "log": [
-  "[07:01:03] index rows: KOSPI 1727  KOSDAQ 1727  asof 20261230",
-  "[07:01:05] market_sum sosok=0: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:01:06] market_sum sosok=1: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
-  "[07:01:06] market list from HTML too short, trying Naver mobile API",
-  "[07:01:23] listed rows: 3886",
-  "[07:01:29] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
-  "[07:01:29] universe: 350  (top mktcap proxy)",
-  "[07:03:30] universe history: naver: 350 ok / 0 failed",
-  "[07:03:41] turnover api failed (rows=0); using universe trading value",
-  "[07:03:43] vkospi siseJson rows: 0",
-  "[07:03:43] vkospi mobile api rows: 0",
-  "[07:03:49] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
-  "[07:03:50] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1796 days total margin=skip: Expecting value: line 1 column 1 (char 0) vkospi=unavailable (0 fetched, 0 total incl. stored)"
+  "[11:43:43] index rows: KOSPI 1727  KOSDAQ 1727  asof 20261230",
+  "[11:43:45] market_sum sosok=0: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[11:43:46] market_sum sosok=1: no stock table (tables=0, html=99860b, title=援 : ㅼ媛  - Npay 利沅)",
+  "[11:43:46] market list from HTML too short, trying Naver mobile API",
+  "[11:44:01] listed rows: 3886",
+  "[11:44:07] kospi200 page 1 failed: fetch failed https://finance.naver.com/sise/entryJongmok.naver {'page': 1}: HTTP 410",
+  "[11:44:07] universe: 350  (top mktcap proxy)",
+  "[11:45:57] universe history: naver: 350 ok / 0 failed",
+  "[11:46:08] turnover api failed (rows=0); using universe trading value",
+  "[11:46:09] vkospi siseJson rows: 0",
+  "[11:46:09] vkospi mobile api rows: 0",
+  "[11:46:16] vkospi index page failed: fetch failed https://finance.naver.com/sise/sise_index_day.naver {'code': 'VKOSPI', 'page': 1}: HTTP 410",
+  "[11:46:17] inputs: bond=ok etf=ok foreign=trend endpoint: snapshot only (1 day per run), 1796 days total margin=skip: Expecting value: line 1 column 1 (char 0) vkospi=unavailable (0 fetched, 0 total incl. stored)"
  ]
 }
